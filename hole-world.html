@@ -853,9 +853,9 @@ $('play').onclick=()=>{try{
  if(title==='LEVEL COMPLETE!'){level++;configureRound();buildWorld(true)}
  else if(title==='TIME IS UP!'){configureRound();buildWorld(false);track('game_restart',{difficulty,level})}
  else if(title==='HOLE WORLD'){configureRound();remaining=time;updateHud()}
- playing=true;last=performance.now();track('game_start',{difficulty,level})
+ playing=true;last=performance.now();if(title==='PAUSED')track('game_resume',{difficulty,level});else track('game_start',{difficulty,level})
 }catch(err){console.error('Hole World start error',err);$('overlay').classList.remove('hidden');$('description').textContent='Could not start: '+(err?.message||String(err));$('play').textContent='TRY AGAIN ↻'}};
-$('pause').onclick=()=>{if(playing){playing=false;up();showEnd(false,'PAUSED','Your city is waiting. Resume whenever you are ready.',true)}};
+$('pause').onclick=()=>{if(playing){playing=false;up();track('game_pause',{difficulty,level});showEnd(false,'PAUSED','Your city is waiting. Resume whenever you are ready.',true)}};
 window.addEventListener('keydown',e=>{if(e.code==='Escape'&&playing){playing=false;up();showEnd(false,'PAUSED','Your city is waiting. Resume whenever you are ready.',true)}});
 $('sound').onclick=()=>{soundOn=!soundOn;$('sound').textContent=soundOn?'🔊':'🔇'};
 document.querySelectorAll('#difficulty button').forEach(button=>button.addEventListener('click',()=>{
