@@ -16,31 +16,37 @@ body:has(#overlay.hidden) .mp-button{display:none}
 @media(max-width:540px){#hud{gap:5px;width:calc(100% - 12px)}.pill{padding:7px 5px;border-radius:11px}.pill strong{font-size:16px}.pill small{font-size:9px;letter-spacing:.65px}#progress{top:calc(max(14px,env(safe-area-inset-top)) + 62px);width:calc(100% - 20px)}#level{top:calc(max(14px,env(safe-area-inset-top)) + 83px);font-size:9px}#bonus{top:calc(max(14px,env(safe-area-inset-top)) + 81px);font-size:9px}}
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500})</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-FJLZEC3YXJ"></script><script>gtag('js',new Date());gtag('config','G-FJLZEC3YXJ')</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7353380398910735" crossorigin="anonymous"></script>
-<meta property="og:type" content="website"><meta property="og:site_name" content="Mindora Games"><meta property="og:title" content="Hole World - Free 3D Black Hole Arcade Game | Mindora"><meta property="og:description" content="Play Hole World, a free 3D browser arcade game. Steer a growing portal through miniature cities, collect small objects first and beat the clock."><meta property="og:url" content="https://playmindora.com/hole-world.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Hole World - Free 3D Black Hole Arcade Game | Mindora"><meta name="twitter:description" content="Play Hole World, a free 3D browser arcade game. Steer a growing portal through miniature cities, collect small objects first and beat the clock."></head><body><div id="game" aria-label="3D Hole World game area"></div><div id="hud"><div class="pill"><small>TIME</small><strong id="time">300</strong></div><div class="pill gold"><small>COLLECTED</small><strong id="score">0 / 75</strong></div><div class="pill"><small>PORTAL</small><strong id="size">LV 1</strong></div></div><div id="progress"><div id="fill"></div></div><div id="level">🌈 CANDY GARDEN · LEVEL 1</div><div id="notice"></div><div id="bonus" aria-live="polite">⭐ <b id="points">0</b> PTS · <span id="combo">COMBO ×1</span></div><div id="bottom"><a href="./">← Games</a><span class="hint">Hold + drag · Desktop: WASD / arrows</span><button id="pause" aria-label="Pause game">Ⅱ PAUSE</button><button id="sound" aria-label="Toggle sound">🔊</button></div><div id="overlay"><section class="panel"><div class="emoji" id="face">🌀🍭</div><h1 id="heading">HOLE WORLD</h1><p id="description">A tiny portal. A world of treasures! Touch, drag in a direction and <b>keep holding</b> to move continuously. First swallow <b>small toys, candy and gifts</b>. After 28 items, your hole can swallow <b>cars</b> too. Race the clock, chain combos and grow the portal to swallow cars. Pick your challenge!</p><div id="difficulty" role="group" aria-label="Choose difficulty"><button type="button" data-mode="easy" aria-pressed="false">EASY</button><button type="button" data-mode="medium" aria-pressed="true">MEDIUM</button><button type="button" data-mode="hard" aria-pressed="false">HARD</button></div><span id="best">Collect objects, earn points, unlock new cities</span><button id="play">LET'S PLAY ▶</button><button id="share" type="button" hidden>↗ SHARE YOUR SCORE</button><div class="note">Free 3D browser game · No install · Progress saved locally</div></section></div><div id="error">This game needs WebGL and a modern browser.<p><a href="./">Back to Mindora Games</a></p></div>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Mindora Games"><meta property="og:title" content="Hole World - Free 3D Black Hole Arcade Game | Mindora"><meta property="og:description" content="Play Hole World, a free 3D browser arcade game. Steer a growing portal through miniature cities, collect small objects first and beat the clock."><meta property="og:url" content="https://playmindora.com/hole-world.html"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Hole World - Free 3D Black Hole Arcade Game | Mindora"><meta name="twitter:description" content="Play Hole World, a free 3D browser arcade game. Steer a growing portal through miniature cities, collect small objects first and beat the clock."></head><body><div id="game" aria-label="3D Hole World game area"></div><div id="hud"><div class="pill"><small>TIME</small><strong id="time">300</strong></div><div class="pill gold"><small>COLLECTED</small><strong id="score">0 / 75</strong></div><div class="pill"><small>PORTAL</small><strong id="size">LV 1</strong></div></div><div id="progress"><div id="fill"></div></div><div id="level">🌈 CANDY GARDEN · LEVEL 1</div><div id="notice"></div><div id="bonus" aria-live="polite">⭐ <b id="points">0</b> PTS · <span id="combo">COMBO ×1</span></div><div id="bottom"><a href="./">← Games</a><span class="hint">Hold + drag · Desktop: WASD / arrows</span><button id="pause" aria-label="Pause game">Ⅱ PAUSE</button><button id="sound" aria-label="Toggle sound">🔊</button></div><div id="overlay"><section class="panel"><div class="emoji" id="face">🌀🍭</div><h1 id="heading">HOLE WORLD</h1><p id="description">A tiny portal. A world of treasures! Touch, drag in a direction and <b>keep holding</b> to move continuously. First swallow <b>small toys, candy and gifts</b>. After 28 items, your hole can swallow <b>cars</b> too. Race the clock, chain combos and grow the portal to swallow cars. Pick your challenge!</p><div id="difficulty" role="group" aria-label="Choose difficulty"><button type="button" data-mode="easy" aria-pressed="false">EASY</button><button type="button" data-mode="medium" aria-pressed="true">MEDIUM</button><button type="button" data-mode="hard" aria-pressed="false">HARD</button></div><span id="best">Collect objects, earn points, unlock new cities</span><button id="play">LET'S PLAY ▶</button><a id="boot-back" href="./" hidden style="color:#e7f5ff">← Back to games</a><button id="share" type="button" hidden>↗ SHARE YOUR SCORE</button><div class="note">Free 3D browser game · No install · Progress saved locally</div></section></div><div id="error">This game needs WebGL and a modern browser.<p><a href="./">Back to Mindora Games</a></p></div>
 <script>
 (function(){
-const b=document.getElementById('play'),overlay=document.getElementById('overlay'),desc=document.getElementById('description');
+const play=document.getElementById('play'), desc=document.getElementById('description'), error=document.getElementById('error'), back=document.getElementById('boot-back'), original=desc.innerHTML;
+let failed=false;
 window.__holeReady=false;
-b.textContent='LOADING 3D…';
-b.addEventListener('click',function(){
-if(window.__holeReady)return;
-desc.textContent='The 3D engine has not finished loading. Please reload this page. If this continues, try Safari or Chrome directly.';
-b.textContent='RELOAD GAME ↻';
-b.onclick=null;
-b.addEventListener('click',()=>location.reload(),{once:true});
-},{once:true});
-window.setTimeout(function(){if(!window.__holeReady){b.textContent='RELOAD GAME ↻';desc.textContent='The 3D engine did not load. Tap to reload, or open this game in Safari or Chrome.'}},22000);
-window.addEventListener('error',function(e){if(!window.__holeReady){desc.textContent='Game startup error: '+(e.message||'3D engine failed to load');b.textContent='RELOAD GAME ↻'}});
-window.addEventListener('unhandledrejection',function(e){if(!window.__holeReady){desc.textContent='3D engine load failed. Please try reloading or using another browser.';b.textContent='RELOAD GAME ↻'}});
+play.disabled=true;
+play.textContent='LOADING 3D…';
+window.__holeFail=message=>{
+ if(window.__holeReady||failed)return;
+ failed=true;back.hidden=false;play.disabled=false;play.textContent='RELOAD GAME ↻';desc.textContent=message;
+};
+window.__holeBootDone=()=>{
+ window.__holeReady=true;failed=false;clearTimeout(timer);
+ error.style.display='none';back.hidden=true;desc.innerHTML=original;play.disabled=false;play.textContent="LET'S PLAY ▶";
+};
+play.addEventListener('click',event=>{
+ if(failed&&!window.__holeReady){event.stopImmediatePropagation();location.reload()}
+},true);
+const generic='The 3D engine did not load. Tap to retry or try a different browser.';
+const timer=window.setTimeout(()=>window.__holeFail(generic),22000);
+window.addEventListener('error',event=>{if(event instanceof ErrorEvent)window.__holeFail(generic)});
+window.addEventListener('unhandledrejection',()=>window.__holeFail(generic));
 })();
 </script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script type="module">
-const launchButton=document.getElementById("play");launchButton.disabled=true;launchButton.textContent="LOADING 3D…";
 let THREE;
 try{THREE=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')}
 catch(primaryError){try{THREE=await import('https://unpkg.com/three@0.170.0/build/three.module.js')}
-catch(secondaryError){document.getElementById('error').style.display='block';document.getElementById('error').innerHTML='Unable to load the 3D engine. Please check your connection and refresh the page.<p><a href="./">Back to Mindora Games</a></p>';throw secondaryError}}
+catch(secondaryError){window.__holeFail('Unable to download the 3D engine. Check your connection and tap to reload.');throw secondaryError}}
 const $=id=>document.getElementById(id),W=62,D=90,container=$('game');
 let ripple,effectMat,sparkPool=[],sparkCursor=0,swirlStars=[],vortexRings=[];
 const assetLibrary=new Map();
@@ -879,5 +885,5 @@ try{const v=JSON.parse(localStorage.getItem('mindora-hole-world-v1')||'{}');if(N
 try{const savedMode=localStorage.getItem('mindora-hole-world-mode');if(MODES[savedMode])difficulty=savedMode}catch{}
 document.querySelectorAll('#difficulty button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===difficulty)));
 configureRound();showBest();
-try{init();const premiumCount=await loadPremiumModels();buildWorld();window.__holeReady=true;launchButton.disabled=false;launchButton.textContent="LET'S PLAY ▶";console.info('Mindora Kenney models ready:',premiumCount)}catch(e){console.error('Hole World init failed',e);$('error').style.display='block';$('error').innerHTML='The 3D game could not start on this browser. Try refreshing or using Safari / Chrome.<p><a href="./">Back to Mindora Games</a></p>'}
+try{init();const premiumCount=await loadPremiumModels();buildWorld();window.__holeBootDone();console.info('Mindora Kenney models ready:',premiumCount)}catch(e){console.error('Hole World init failed',e);window.__holeFail('3D could not start. Tap to retry, check that hardware acceleration is enabled, or try another browser. You can also return to Games.')}
 </script><script src="./questbook.js"></script><script src="./player-profile.js"></script></body></html>
